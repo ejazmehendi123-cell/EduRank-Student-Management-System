@@ -200,7 +200,7 @@ All seed accounts use the password: **`Password@123`**
 
 ## 📱 Running on Android Studio & Android Emulator
 
-The project includes the full native Android configuration inside `frontend/android/`.
+The project includes the full native Android configuration inside `android/`.
 
 ### Option A: Direct Command-Line Run to Emulator
 1. Start your Android Emulator in Android Studio (or from CLI):
