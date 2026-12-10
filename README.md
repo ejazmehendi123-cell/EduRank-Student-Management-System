@@ -296,7 +296,7 @@ npm test
 
 Verifies:
 - Form validation for emails, passwords, and roll numbers
-- Redux `authSlice` login lifecycle, session restoration, and logout cleanup
+- Redux `authSlice` login lifecycle, session restoration and logout cleanup
 - Dynamic profile point updates
 - Redux `leaderboardSlice` pagination metadata and tie-rank ingestion
 
