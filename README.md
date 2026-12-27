@@ -315,7 +315,7 @@ Verifies:
    - Navigate to the **Leaderboard** tab to view the live rankings. Notice students Priya & Amit are tied at Rank #2 with 900 points.
 4. **Log in as Teacher**:
    - Log out, then tap **"👨‍🏫 Teacher Demo"** (`teacher@school.edu` / `Password@123`).
-   - Observe faculty metrics: Enrolled Students, Total Points Distributed, and Top Performers.
+   - Observe faculty metrics: Enrolled Students, Total Points Distributed and Top Performers.
 5. **Award Points & Observe Real-Time Rank Change**:
    - Go to **Leaderboard** or **Students**. Select **Sneha Rao** (Rank 4, 850 pts).
    - Tap **"Award Points"**, select `+75`, enter reason `"Won National Robotics Hackathon"`, and submit.
