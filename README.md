@@ -318,7 +318,7 @@ Verifies:
    - Observe faculty metrics: Enrolled Students, Total Points Distributed and Top Performers.
 5. **Award Points & Observe Real-Time Rank Change**:
    - Go to **Leaderboard** or **Students**. Select **Sneha Rao** (Rank 4, 850 pts).
-   - Tap **"Award Points"**, select `+75`, enter reason `"Won National Robotics Hackathon"`, and submit.
+   - Tap **"Award Points"**, select `+75`, enter reason `"Won National Robotics Hackathon"` and submit.
    - Sneha's score immediately increases to **925 pts**, and her rank leaps to **Rank #2**!
    - Priya and Amit move to Rank #3 (Tied).
 6. **Test Negative Balance Guard**:
