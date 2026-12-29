@@ -311,7 +311,7 @@ Verifies:
    - `cd frontend && npx expo start --web` (or run on mobile emulator).
 3. **Log in as Student**:
    - Tap **"🎓 Student Demo"** or enter `rahul@student.edu` / `Password@123`.
-   - Observe Rank **#1**, **950 pts**, and academic overview.
+   - Observe Rank **#1**, **950 pts** and academic overview.
    - Navigate to the **Leaderboard** tab to view the live rankings. Notice students Priya & Amit are tied at Rank #2 with 900 points.
 4. **Log in as Teacher**:
    - Log out, then tap **"👨‍🏫 Teacher Demo"** (`teacher@school.edu` / `Password@123`).
