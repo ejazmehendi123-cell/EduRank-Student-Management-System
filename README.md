@@ -99,7 +99,7 @@ It implements role-based access control (RBAC) for **STUDENTS** and **TEACHERS**
 │   │   ├── services/                      # Axios client with JWT interceptor, SecureStore token storage
 │   │   ├── theme/                         # Color palettes & typography
 │   │   └── utils/                         # Validators, formatters, constants
-│   └── __tests__/                         # Jest frontend unit tests
+│   └── __tests__/                         # Jest frontend unit test
 │
 ├── docker-compose.yml                     # PostgreSQL 16 container definition
 ├── .env.example                           # Template for environment variables
