@@ -325,5 +325,5 @@ Verifies:
    - Select a student with 0 points (or low points) and attempt to deduct more than their total.
    - The backend rejects the request with HTTP 400: *"Total points cannot be negative"*.
 7. **Toggle Theme**:
-   - Tap the moon/sun icon in the header to switch between Light and Dark themes. Observe immediate palette adaptation.
+   - Tap the moon or sun icon in the header to switch between Light and Dark themes. Observe immediate palette adaptation.
 
